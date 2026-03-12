@@ -1,0 +1,45 @@
+﻿<%@ Control Language="C#" AutoEventWireup="true" CodeBehind="Sidebar.ascx.cs" Inherits="paper_generator.users.inc.Sidebar" %>
+
+<div class="sidebar">
+    <h2>Menu</h2>
+    <ul>
+        <li><a href="Dashboard.aspx">📊 Dashboard</a></li>
+        <li><a href="CourseList.aspx">📚 Course List</a></li>
+        <li><a href="ClassList.aspx">🏫 Class List</a></li>
+        <li><a href="QuestionPaperList.aspx">📄 Question Paper List</a></li>
+        <li><a href="Logout.aspx">🚪 Logout</a></li>
+    </ul>
+</div>
+
+<style>
+    .sidebar {
+        width: 250px;
+        background: #343a40;
+        color: white;
+        height: 100vh;
+        padding-top: 20px;
+        position: fixed;
+    }
+    .sidebar h2 {
+        text-align: center;
+        padding-bottom: 20px;
+        border-bottom: 1px solid #555;
+    }
+    .sidebar ul {
+        list-style: none;
+        padding: 0;
+    }
+    .sidebar ul li {
+        padding: 15px;
+        text-align: left;
+        border-bottom: 1px solid #555;
+    }
+    .sidebar ul li a {
+        text-decoration: none;
+        color: white;
+        display: block;
+    }
+    .sidebar ul li:hover {
+        background: #495057;
+    }
+</style> 
